@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Запрос ставки и условий - VISMA</title>
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+
+    <header>
+        <div class="container row">
+            <div class="logo">VISMA</div>
+            <nav>
+                <a href="home.html">О компании</a>
+                <a href="#">Новости</a>
+                <a href="#">Услуги</a>
+                <a href="#">Закупки</a>
+                <a href="ixa.html">Клиентам</a>
+                <a href="document.html">Контакты</a>
+            </nav>
+            <div class="header-right">
+                <span>Поиск</span>
+                <span>RU</span>
+            </div>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="breadcrumbs">Главная &nbsp;/&nbsp; Клиентам &nbsp;/&nbsp; Запрос ставки и условий погрузочно-разгрузочных работ</div>
+        
+        <main class="main-section">
+            <h1>Запрос ставки и условий погрузочно-<br>разгрузочных работ</h1>
+
+            <form>
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label>НАИМЕНОВАНИЕ ГРУЗА *</label>
+                        <input type="text" required>
+                    </div>
+                    <div class="form-group">
+                        <label>РАЗМЕР ПАРТИИ *</label>
+                        <input type="text" required>
+                    </div>
+                    <div class="form-group">
+                        <label>ЕД. ИЗМЕРЕНИЯ *</label>
+                        <select required>
+                            <option value="">Выберите из списка</option>
+                            <option value="тонны">Тонны</option>
+                            <option value="куб.м">Кубические метры</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>НАИМЕНОВАНИЕ ТАРЫ/УПАКОВКИ *</label>
+                        <select required>
+                            <option value="">Выберите из списка</option>
+                            <option value="контейнер">Контейнер</option>
+                            <option value="ящик">Ящик</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>ОПАСНОСТЬ (КЛАСС ИМО/ОН)</label>
+                        <input type="text">
+                    </div>
+                    <div class="form-group">
+                        <label>ПЕРИОД ПОСТУПЛЕНИЯ НА ТЕРМИНАЛ</label>
+                        <select>
+                            <option value="">Выберите из списка</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>НАПРАВЛЕНИЕ В ПОРТ</label>
+                        <select>
+                            <option value="">Выберите из списка</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>СПОСОБ ОТПРАВЛЕНИЯ ИЗ ПОРТА</label>
+                        <select>
+                            <option value="">Выберите из списка</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>ЛИНЕЙНЫЙ ПЕРЕВОЗЧИК</label>
+                        <input type="text">
+                    </div>
+                    <div class="form-group">
+                        <label>ОПАСНОСТЬ ТИТУЛА (ЕСЛИ ЕСТЬ)</label>
+                        <input type="text">
+                    </div>
+                    <div class="form-group" style="width: 100%;">
+                        <label>ДОПОЛНИТЕЛЬНЫЕ ТРЕБОВАНИЯ К ГРУЗУ</label>
+                        <textarea rows="4"></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label>ПРИКРЕПИТЬ ФАЙЛ</label>
+                        <div class="file-upload">
+                            <button type="button">ВЫБРАТЬ ФАЙЛ</button>
+                            <span>Файл не выбран</span>
+                        </div>
+                    </div>
+                </div>
+
+                <h2>Просим сообщить:</h2>
+                <div class="checkbox-group">
+                    <label><input type="checkbox"> Ставку ПРР</label>
+                    <label><input type="checkbox"> Срок технологического накопления груза</label>
+                    <label><input type="checkbox"> Сроки хранения груза сверх технологического накопления</label>
+                    <label><input type="checkbox"> Возможность приема и технологические возможности терминала</label>
+                </div>
+
+                <h2>Информация для обратной связи:</h2>
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label>ИМЯ, ФАМИЛИЯ *</label>
+                        <input type="text" required>
+                    </div>
+                    <div class="form-group">
+                        <label>НАЗВАНИЕ КОМПАНИИ *</label>
+                        <input type="text" required>
+                    </div>
+                    <div class="form-group">
+                        <label>EMAIL ДЛЯ СВЯЗИ *</label>
+                        <input type="text" required>
+                    </div>
+                    <div class="form-group">
+                        <label>ТЕЛЕФОН ДЛЯ СВЯЗИ *</label>
+                        <input type="text" required>
+                    </div>
+                </div>
+
+                <div class="btn-container">
+                    <button type="submit" class="submit-btn">ОТПРАВИТЬ &nbsp; &rarr;</button>
+                </div>
+            </form>
+        </main>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-top">
+            <div class="container row">
+                <div>123456, г. Тамима, ул. Морская, д. 21</div>
+                <div class="footer-logo">VISMA</div>
+                <div>+7 (123) 456-67-89 &nbsp;&nbsp;&nbsp;&nbsp; order@visma.ru</div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container footer-grid">
+                <div>
+                    <h4>ИНФОРМАЦИЯ О ЮР. ЛИЦЕ</h4>
+                    <p>ОГРН 1111111111111</p>
+                    <p>ИНН 222222222222</p>
+                    <p>КПП 333333333</p>
+                    <p>ОКПО 44444444 ОКВЭД 52.24</p>
+                    <p>ОКТМО 55555555555</p>
+                </div>
+                <div>
+                    <h4>ЗАКУПКИ</h4>
+                    <a href="#">Нормативные документы</a>
+                    <a href="#">Закупки на VISMA.Order</a>
+                    <a href="#">Закупки на VISMA.Tender</a>
+                </div>
+                <div>
+                    <h4>АКЦИОНЕРАМ</h4>
+                    <a href="#">Устав VISMA</a>
+                    <a href="#">Свидетельства гос.регистрации</a>
+                    <a href="#">Список аффилированных лиц</a>
+                    <a href="#">Информация</a>
+                    <a href="#">Отчеты</a>
+                </div>
+                <div>
+                    <h4>О КОМПАНИИ</h4>
+                    <a href="#">Port segodnya</a>
+                    <a href="#">Xarakteristiki porta</a>
+                    <a href="#">Istoriya</a>
+                    <a href="#">Diplomi i nagradi</a>
+                    <a href="#">Transportnaya bezopasnost</a>
+                    <a href="#">Ekologiya</a>
+                    <a href="#">Pravovaya informaciya</a>
+                </div>
+            </div>
+            <div class="copyright">ВСЕ ПРАВА ЗАЩИЩЕНЫ АО VISMA</div>
+        </div>
+    </footer>
+
+</body>
+</html>
