@@ -11,6 +11,15 @@
     flex-wrap: wrap;
 }
 
+.intro {
+    background-image: url('../img/Rectangle 23.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 100%;
+    min-height: 500px;
+}
+
 .intro-text {
     width: calc(50% - 20px);
 }
@@ -21,6 +30,7 @@
     margin-bottom: 25px;
     line-height: 1.2;
 }
+
 
 .intro-text p {
     font-size: 16px;
